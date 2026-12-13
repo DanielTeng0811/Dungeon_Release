@@ -1,6 +1,6 @@
 # Final Project: Dungeon
 
-**Release: Monday, December 14, 2026, 13:30 · Due: Friday, December 25, 2026, 23:59** (tentative)
+**Release: Monday, December 14, 2026, 13:30 · Due: Friday, December 25, 2026, 23:59**
 
 **Warning:** do not submit code that an AI generated in one go. In the Week 17 demo the TAs will ask you to explain every function you submit. If you cannot explain your own code, it counts as not your work. Build the project part by part, and make sure you understand each part before moving on.
 
